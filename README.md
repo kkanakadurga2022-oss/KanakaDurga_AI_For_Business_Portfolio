@@ -11,7 +11,7 @@ These projects have given me a real insight into how machine learning can be use
 
 AI Statement:
 
-I used Generative AI tools (including ChatGPT) as a learning and support tool throughout these projects. It was a huge help in understanding the ML concepts, in clarifying the technical bits, in debugging, in improving the quality of my explanations and in structuring my project documentation. I would look at the AI output, make the necessary amendments and use it to support my own learning and to complete the assignments. It was an aid to my learning and to the development of my own skills.
+I used Generative AI tools  as a learning and support tool throughout these projects. It was a huge help in understanding the ML concepts, in clarifying the technical bits, in debugging, in improving the quality of my explanations and in structuring my project documentation. I would look at the AI output, make the necessary amendments and use it to support my own learning and to complete the assignments. It was an aid to my learning and to the development of my own skills.
 
 Projects Completed in This Course:
 
